@@ -1,0 +1,35 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace bankingapp.model
+{
+    internal class States
+    {
+    public static Dictionary<string, List<string>> stateDistricts = new Dictionary<string, List<string>>(){
+    {"Bihar", new List<string>(){ "Araria", "Arwal", "Aurangabad", "Banka", "Begusarai", "Bhagalpur", "Bhojpur", "Buxar", "Darbhanga", "East Champaran", "Gaya", "Gopalganj", "Jamui", "Jehanabad", "Kaimur", "Katihar", "Khagaria", "Kishanganj", "Lakhisarai", "Madhepura", "Madhubani", "Munger", "Muzaffarpur", "Nalanda", "Nawada", "Patna", "Purnea", "Rohtas", "Saharsa",}},
+    {"Maharashtra", new List<string>(){"Ahmednagar", "Akola", "Amravati", "Aurangabad", "Beed", "Bhandara", "Buldhana", "Chandrapur", "Dhule", "Gadchiroli", "Gondia", "Hingoli", "Jalgaon", "Jalna", "Kolhapur", "Latur", "Mumbai City", "Mumbai Suburban", "Nagpur", "Nanded", "Nandurbar", "Nashik", "Osmanabad", "Palghar", "Parbhani", "Pune"}},
+    {"Gujarat", new List<string>(){ "Ahmedabad", "Amreli", "Anand", "Aravalli", "Banaskantha", "Bharuch", "Bhavnagar", "Botad", "Chhotaudepur", "Dahod", "Devbhumi Dwarka", "Gandhinagar", "Gir Somnath", "Jamnagar", "Junagadh", "Kutch", "Kheda", "Mahesana", "Mahisagar", "Morbi", "Narmada", "Navsari", "Panchmahal", "Patan", "Porbandar", "Rajkot"}},
+    { "Andhra Pradesh",new List<string>() { "Anantapur", "Chittoor", "East Godavari", "Guntur", "Kadapa", "Krishna", "Kurnool", "Nellore", "Srikakulam", "Visakhapatnam" } },
+    { "Arunachal Pradesh",new List<string>() { "Anjaw", "Changlang", "Dibang Valley", "East Kameng", "East Siang", "Itanagar", "Kra Daadi", "Kurung Kumey", "Lohit", "Longding", "Lower Dibang Valley", "Lower Subansiri", "Namsai", "Papumpare", "Shi - Yomi", "Siang", "Tawang", "Tirap", "Upper Siang", "Upper Subansiri", "West Kameng" } },
+    { "Assam",new List<string>() { "Bajali", "Baksa", "Barpeta", "Biswanath", "Bongaigaon", "Cachar", "Charaideo", "Chirang", "Darrang", "Dhemaji", "Dhubri", "Dibrugarh", "Dima Hasao", "Goalpara", "Golaghat", "Hailakandi", "Hojai", "Jorhat", "Kamrup", "Kamrup Metropolitan", "Karbi Anglong", "Karimganj", "Kokrajhar", "Lakhimpur", "Majuli", "Morigaon", "Nagaon", "Nalbari", "Sivasagar" } },
+    { "Chhattisgarh",new List<string>() { "Balod", "Baloda Bazar", "Balrampur", "Bastar", "Bemetara", "Bijapur", "Bilaspur", "Dantewada", "Dhamtari", "Durg", "Gariaband", "Gaurela - Pendra - Marwahi", "Janjgir - Champa", "Jashpur", "Kabirdham", "Kanker", "Khairagarh - Chhuikhadan - Gandai", "Kondagaon", "Korba", "Korea", "Mahasamund", "Manendragarh - Chirmiri - Bharatpur", "Mohla - Manpur - Ambagarh Chowki", "Mungeli", "Narayanpur", "Raigarh" } },
+    { "Goa",new List<string> (){ "North Goa", "South Goa" } },
+    { "Haryana",new List<string>() { "Ambala", "Bhiwani", "Charkhi Dadri", "Faridabad", "Fatehabad", "Gurgaon", "Hisar", "Jhajjar", "Jind", "Kaithal", "Karnal", "Kurukshetra", "Mahendragarh", "Narnaul", "Palwal", "Panchkula", "Rewari", "Rohtak", "Sirsa", "Sonipat", "Yamunanagar", "Fatehabad" } },
+    { "Himachal Pradesh",new List<string>() { "Bilaspur", "Chamba", "Hamirpur", "Kangra", "Kinnaur", "Kullu", "Mandi", "Shimla", "Solan", "Sirmaur", "Una" } },
+    { "Jharkhand",new List<string>() { "Bokaro", "Chatra", "Deoghar", "Dhanbad", "Dumka", "East Singhbhum", "Garhwa", "Giridih", "Godda", "Gumla", "Hazaribagh", "Jamtara", "Khunti", "Koderma", "Latehar", "Latehar", "Lohardaga", "Pakur", "Palamu", "Ramgarh", "Sahebganj", "Simdega", "West Singhbhum" } },
+    { "Karnataka",new List<string>() { "Bagalkot", "Ballari", "Belagavi", "Bengaluru Rural", "Bengaluru Urban", "Bidar", "Chamarajanagar", "Chikkaballapura", "Chikkamagaluru", "Chitradurga", "Dakshina Kannada", "Davanagere", "Dharwad", "Gadag", "Hassan", "Haveri", "Kalaburagi", "Kodagu", "Kolar", "Koppal", "Mandya", "Mysuru", "Raichur", "Ramanagara", "Shivamogga" } },
+    { "Kerala",new List<string>() { "Kasaragod", "Kannur", "Wayanad", "Kozhikode", "Malappuram ", "Thiruvananthapuram", "Kollam", "Alappuzha", "Pathanamthitta", "Kottayam", "Idukki" } },
+    { "Madhya Pradesh",new List<string>() { "Agar Malwa", "Alirajpur", "Anuppur", "Ashoknagar", "Balaghat", "Barwani", "Betul", "Bhind", "Bhopal", "Burhanpur", "Chhatarpur", "Chhindwara", "Damoh", "Datia", "Dewas", "Dhar", "Dindori", "Guna", "Gwalior", "Harda", "Hoshangabad", "Indore", "Jabalpur", "Jhabua", "Katni", "Khandwa", "Khargone", "Mandla" } },
+    { "Manipur",new List<string>() { "Bishnupur", "Churachandpur", "Imphal East", "Imphal West", "Kakching", "Kangpokpi", "Thoubal", "Ukhrul", "Senapati", "Tamenglong", "Tengnoupal", "Chandel", "Noney", "Pherzawl" } },
+    { "Meghalaya",new List<string>() { "East Garo Hills", "East Khasi Hills", "East Jaintia Hills", "North Garo Hills", "South Garo Hills", "West Garo Hills", "West Khasi Hills", "Ri - Bhoi", "South West Garo Hills", "South West Khasi Hills", "West Jaintia Hills" } },
+    { "Mizoram",new List<string>() { "Aizawl", "Champhai", "Kolasib", "Lawngtlai", "Lunglei", "Mamit", "Saitual", "Serchhip", "Saiha", "Chhimtuipui" } },
+    { "Nagaland",new List<string>() { "Dimapur", "Kiphire", "Kohima", "Longleng", "Mokokchung", "Mon", "Niuland", "Phek", "Peren", "Tseminyu", "Tuensang", "Wokha", "Zunheboto" } },
+    { "Odisha",new List<string>() { "Angul", "Balangir", "Balasore", "Bargarh", "Bhadrak", "Boudh", "Cuttack", "Debagarh", "Dhenkanal", "Gajapati", "Ganjam", "Jagatsinghpur", "Jajpur", "Jharsuguda", "Kalahandi", "Kandhamal", "Kendrapara", "Kendujhar", "Khordha", "Koraput", "Malkangiri", "Mayurbhanj", "Nabarangpur", "Nayagarh", "Nuapada", "Puri", "Rayagada" } },
+    { "Punjab",new List<string>() { "Amritsar", "Bathinda", "Faridkot", "Firozpur", "Gurdaspur", "Hoshiarpur", "Jalandhar", "Kapurthala", "Ludhiana", "Mansa", "Moga", "Mohali", "Pathankot", "Sangrur", "Shaheed Bhagat Singh Nagar", "Tarn Taran", "Barnala", "Fazilka", "Moga", "Rupnagar", "Sri Muktsar Sahib", "Una" } },
+    { "Rajasthan",new List<string>() { "Ajmer", "Alwar", "Banswara", "Baran", "Barmer", "Bharatpur", "Bhilwara", "Bikaner", "Bundi", "Chittorgarh", "Churu", "Dausa", "Dholpur", "Dungarpur", "Hanumangarh", "Jaipur", "Jaisalmer", "Jalore", "Jhalawar", "Jhunjhunu", "Jodhpur", "Karauli", "Kota", "Nagaur", "Pali" } },
+    { "Tamil Nadu",new List<string>() { "Ariyalur", "Chengalpattu", "Chennai", "Coimbatore", "Cuddalore", "Dharmapuri", "Dindigul", "Erode", "Kallakurichi", "Kancheepuram", "Kanniyakumari", "Karur", "Krishnagiri", "Madurai", "Mayiladuthurai", "Nagapattinam", "Namakkal", "Nilgiris", "Perambalur", "Pudukkottai", "Ramanathapuram", "Ranipet", "Salem", "Sivaganga", "Tenkasi", "Thanjavur", "Theni", "Thoothukudi", "Tiruchirappalli", "Tirunelveli", "Tirupathur" } },
+    { "Uttar Pradesh",new List<string>() { "Ambedkar Nagar", "Amethi", "Amroha", "Auraiya", "Azamgarh", "Badaun", "Bahraich", "Ballia", "Balrampur", "Banda", "Barabanki", "Bareilly", "Basti", "Bhadohi", "Bijnor", "Budaun", "Bulandshahr", "Chandauli", "Chitrakoot", "Deoria", "Etah", "Etawah", "Ayodhya", "Farrukhabad", "Fatehpur", "Firozabad", "Gautam Buddha Nagar", "Ghaziabad", "Ghazipur", "Gonda", "Gorakhpur", "Hamirpur", "Hapur", "Hardoi" } },
+};
+    }
+}
